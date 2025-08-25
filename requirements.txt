@@ -1,0 +1,33 @@
+# Requirements for Maize Disease Classification Hackathon Submission
+
+# Core ML/DL Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+Pillow>=8.3.0
+
+# Visualization and Progress
+matplotlib>=3.5.0
+tqdm>=4.62.0
+
+# Data Download and Management
+kagglehub>=0.2.0
+
+# Jupyter Notebook Support (if running locally)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Additional utilities
+opencv-python>=4.5.0  # For additional image processing if needed
+seaborn>=0.11.0       # For enhanced visualizations
+
+# GPU Support (uncomment if CUDA available)
+# torch-audio>=2.0.0    # Audio processing utilities
+# torchtext>=0.15.0     # Text processing utilities
+
+# Development and Testing
+pytest>=6.0.0        # For testing
+black>=21.0.0         # Code formatting
+flake8>=3.9.0         # Code linting
